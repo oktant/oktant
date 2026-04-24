@@ -13,8 +13,8 @@
 </div>
 
 ## 👨‍💻 Contributing :
-<div>
-<a href="https://kde.org"><img src="https://kde.org/stuff/clipart/logo/kde-logo-blue-transparent-source.svg" title="Kde" alt="Kde" width="40" height="40"/></a>
-<a href="https://grapheneos.org"><img src="https://grapheneos.social/system/accounts/avatars/109/415/078/265/909/169/original/c74b93c7870e37a0.png" title="GrapheneOS" alt="GrapheneOS" width="40" height="40"/></a>
-<a href="https://sekretess.io"><img src="https://raw.githubusercontent.com/oktant/oktant/main/sekretess_logo.jpg" title="Sekretess" alt="Sekretess" width="40" height="40"/></a>
-</div>
+<p align="left">
+  <a href="https://kde.org"><img src="https://kde.org/stuff/clipart/logo/kde-logo-blue-transparent-source.svg" width="40"/></a>
+  <a href="https://grapheneos.org"><img src="https://grapheneos.social/system/accounts/avatars/109/415/078/265/909/169/original/c74b93c7870e37a0.png" width="40"/></a>
+  <a href="https://sekretess.io"><img src="https://raw.githubusercontent.com/oktant/oktant/main/sekretess_logo.jpg" width="40"/></a>
+</p>
